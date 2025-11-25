@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css"  type="text/css"/>
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="logo">MyPortfolio</div>
+
+        <!-- Hamburger Menu -->
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <nav id="navMenu">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+    <div class="hero-content">
+        <h1>Hi <span>Welcome to My Portfolio</span></h1>
+        <h2>Full Stack MERN Developer</h2>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+    </div>
+
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about-section">
+        <img src="image/my photo.jpg" alt="Profile Picture" class="profile-img"/>
+
+        <div class="about-text">
+            <h1>Hello, I’m <span>Mohammed Nowsath</span></h1>
+            <h3>Full Stack Developer</h3>
+            <p>
+                Full Stack MERN Developer with strong expertise in building dynamic, scalable, and high-performance web applications. Skilled in developing end-to-end solutions using MongoDB, Express.js, React.js, and Node.js. Experienced in designing RESTful APIs, implementing responsive user interfaces, and optimizing application performance. Adept at working with modern development tools, version control systems, and agile methodologies. Passionate about writing clean, reusable code and delivering user-centric solutions. Always eager to learn new technologies and contribute to impactful, real-world projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="projects-section">
+        <h2>My Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <img src="https://t3.ftcdn.net/jpg/02/99/98/28/360_F_299982819_uDrM2fSl9pl6IdUZpFV6EIc4Jh2irC9b.jpg" alt="project1" />
+                <h3>Amazon-Style Product Store</h3>
+                <p>A full product listing UI with search, filters, product details page, cart page, and responsive Amazon-like layout.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.moneycontrol.com/static-mcnews/2018/02/Swiggy.jpg?impolicy=website&width=1280&height=720" alt="project2" />
+                <h3>Swiggy-Style Food Ordering App</h3>
+                <p>A restaurant list UI with food items, delivery time, rating filter, add-to-cart, and mobile-friendly Swiggy-style design.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="https://cdn.dribbble.com/userupload/44616820/file/7f9be13b7f9f0230d2c520b97b26808a.jpg?format=webp&resize=400x300&vertical=center" alt="project3" />
+                <h3>Modern E-Commerce Website</h3>
+                <p>A clean e-commerce UI with categories, product grid, offers banner, wishlist, cart, and checkout page.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Email Address" required />
+            <textarea placeholder="Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+ <footer>
+        <p>&copy; 2025 MyPortfolio. </p>
+ </footer>
+
+</body>
+</html>
